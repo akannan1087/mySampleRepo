@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="engl">
+<html lang="en">
 <head>
-<title>Some relevant title</title>
+<title>this is page title</title>
 </head>
 <body>
 <h2> We are learning webhooks, Maven, Jacoco, Sonarqube, Tomcat Integration!!</h2>
